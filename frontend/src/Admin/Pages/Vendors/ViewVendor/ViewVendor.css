@@ -1,0 +1,90 @@
+.admin-view-vendor-container {
+  padding: 20px;
+}
+
+/* CARD */
+.admin-vendor-card {
+  /* width: 100%; */
+    min-width: 0;
+  background: rgba(0,0,0,0.02);
+  border-radius: 12px;
+  padding: 25px;
+  border: 1px solid rgba(0,0,0,0.17); 
+
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 15px 40px;
+}
+
+.view-vendor-header {
+  margin-bottom: 10px;
+  background-color: rgba(25,135,84,0.70);
+  padding: 20px;
+  border-radius: 20px;
+  border-bottom:1px solid rgb(25,135,84);
+  /* margin-top: 20px; */
+}
+
+.view-vendor-header h2 {
+  font-size: 25px;
+  color: #ffffff;
+  font-weight: 600;
+}
+
+.view-vendor-header p {
+  font-size: 16px;
+  color: #ffffff;
+}
+
+/* ROW */
+.admin-vendor-row {
+    min-width: 0;
+  display: flex;
+  flex-direction: column;
+  padding: 12px;
+  background: rgba(20,184,166,0.08);
+  border-radius: 8px;
+}
+
+.admin-vendor-row strong {
+  font-size: 13px;
+  color: #0f766e;
+}
+
+.admin-vendor-row span {
+  font-size: 15px;
+   word-break: break-word;
+  overflow-wrap: anywhere;
+  white-space: normal;
+}
+
+/* ACTION BUTTONS */
+.admin-vendor-actions {
+  margin-top: 20px;
+  display: flex;
+  gap: 12px;
+}
+
+.admin-edit-vendor-btn {
+  background: rgb(25,135,84);
+  color: #fff;
+  padding: 10px 20px;
+  border-radius: 6px;
+  text-decoration: none;
+}
+
+.admin-delete-vendor-btn {
+  background: #ef4444;
+  color: #fff;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+/* MOBILE */
+@media (max-width: 768px) {
+  .admin-vendor-card {
+    grid-template-columns: 1fr;
+  }
+}

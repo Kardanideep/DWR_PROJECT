@@ -1,0 +1,645 @@
+
+
+.heavySrv-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(380px, 1fr));
+  gap: 20px;
+  padding: 24px;
+}
+
+
+.heavySrv-panel {
+  background: #ffffff;
+  border-radius: 16px;
+  border: 1px solid rgba(0, 0, 0, 0.17);
+  padding: 0;
+  cursor: pointer;
+  transition: all 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+  display: flex;
+  flex-direction: column;
+  box-shadow: 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+  position: relative;
+  overflow: hidden;
+}
+
+.heavySrv-panel:hover {
+  box-shadow: 0 20px 30px -8px rgba(0, 0, 0, 0.15);
+  transform: translateY(-2px);
+  /* border-color: #3b3b3b; */
+}
+
+
+.heavySrv-header {
+  padding: 20px 24px 12px 24px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 3px solid #f0f0f0;
+}
+
+.heavySrv-title-group {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.heavySrv-icon {
+  font-size: 20px;
+  color: #2563eb;
+  background: #eef2ff;
+  width: 36px;
+  height: 36px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 10px;
+}
+
+.heavySrv-header h3 {
+  margin: 0;
+  font-size: 18px;
+  font-weight: 700;
+  color: #0f172a;
+  letter-spacing: -0.02em;
+}
+
+
+.heavySrv-badge {
+  font-size: 12px;
+  font-weight: 700;
+  padding: 6px 16px;
+  border-radius: 100px;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.heavySrv-badge.active {
+  background: #059669;
+  color: white;
+  box-shadow: 0 0 0 1px rgba(5, 150, 105, 0.2);
+}
+
+.heavySrv-badge.inactive {
+  background: #b91c1c;
+  color: white;
+  box-shadow: 0 0 0 1px rgba(185, 28, 28, 0.2);
+}
+
+
+.heavySrv-metrics {
+  padding: 20px 24px;
+  display: grid;
+  grid-template-columns: 1fr auto 1fr auto 1fr;
+  align-items: center;
+  gap: 8px;
+  background: #fafbfc;
+}
+
+.heavySrv-metric {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.heavySrv-metric-label {
+  font-size: 11px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  color: #64748b;
+}
+
+.heavySrv-metric-value {
+  font-size: 15px;
+  font-weight: 600;
+  color: #0f172a;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.heavySrv-amount {
+  color: #0f172a;
+  font-weight: 700;
+  background: #ffffff;
+  padding: 4px 10px;
+  border-radius: 20px;
+  border: 1px solid #e2e8f0;
+  display: inline-block;
+}
+
+.heavySrv-metric-divider {
+  width: 1px;
+  height: 32px;
+  background: #e2e8f0;
+}
+
+
+.heavySrv-actions {
+  padding: 16px 24px 20px 24px;
+  display: flex;
+  gap: 12px;
+  border-top: 1px solid #edf2f7;
+  background: white;
+}
+
+.heavySrv-action-edit,
+.heavySrv-action-view,
+.heavySrv-action-delete {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 12px 16px;
+  border-radius: 10px;
+  font-size: 14px;
+  font-weight: 600;
+  letter-spacing: 0.3px;
+  text-transform: uppercase;
+  transition: all 0.15s ease;
+  border: none;
+  cursor: pointer;
+  text-decoration: none;
+}
+
+
+.heavySrv-action-view {
+  background:#2563eb;
+  color: white;
+  box-shadow: 0 4px 6px -2px rgba(15, 23, 42, 0.2);
+}
+
+.heavySrv-action-view:hover {
+  background: #3167dc;
+  transform: translateY(-1px);
+  box-shadow: 0 8px 12px -4px rgba(15, 23, 42, 0.3);
+}
+
+.heavySrv-action-edit {
+  background: rgb(21, 147, 88);
+  color: white;
+  box-shadow: 0 4px 6px -2px rgba(15, 23, 42, 0.2);
+}
+
+.heavySrv-action-edit:hover {
+  background: rgb(27, 118, 75);
+  transform: translateY(-1px);
+  box-shadow: 0 8px 12px -4px rgba(15, 23, 42, 0.3);
+}
+
+.heavySrv-action-delete {
+  background: #dc2626;
+  color: white;
+  box-shadow: 0 4px 6px -2px rgba(220, 38, 38, 0.2);
+}
+
+.heavySrv-action-delete:hover {
+  background: #b91c1c;
+  transform: translateY(-1px);
+  box-shadow: 0 8px 12px -4px rgba(220, 38, 38, 0.3);
+}
+
+.heavySrv-action-icon {
+  font-size: 16px;
+  line-height: 1;
+}
+
+
+.heavySrv-status-bar {
+  height: 6px;
+  width: 100%;
+  position: absolute;
+  bottom: 0;
+  left: 0;
+}
+
+.heavySrv-status-bar.active {
+  background: linear-gradient(90deg, #059669 0%, #10b981 100%);
+}
+
+.heavySrv-status-bar.inactive {
+  background: linear-gradient(90deg, #b91c1c 0%, #dc2626 100%);
+}
+
+
+@media (max-width: 640px) {
+  .heavySrv-grid {
+    grid-template-columns: 1fr;
+    padding: 16px;
+  }
+  
+  .heavySrv-metrics {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+  
+  .heavySrv-metric-divider {
+    display: none;
+  }
+}
+
+/* modal */
+/* ✦ CLEAN ADMIN MODAL - Light, Structured, Professional */
+
+/* OVERLAY */
+.admSrv-modalOverlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 1000;
+}
+
+.admSrv-modalContainer {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* BACKDROP */
+.admSrv-backdrop {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.45);
+  backdrop-filter: blur(3px);
+}
+
+/* ✦ MODAL - Clean, White, Structured */
+.admSrv-modal {
+  position: relative;
+  width: 1000px;
+  max-width: 90vw;
+  max-height: 85vh;
+  background: white;
+  border-radius: 20px;
+  display: flex;
+  overflow: hidden;
+  box-shadow: 0 20px 35px -8px rgba(0, 0, 0, 0.2);
+}
+
+/* CLOSE */
+.admSrv-close {
+  position: absolute;
+  top: 16px;
+  right: 16px;
+  z-index: 10;
+  width: 32px;
+  height: 32px;
+  border: none;
+  background: white;
+  color: #4b5563;
+  border-radius: 8px;
+  font-size: 18px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+  transition: all 0.2s;
+}
+
+.admSrv-close:hover {
+  background: #f3f4f6;
+  color: #111827;
+}
+
+/* ✦ IMAGES - Clean Grid */
+.admSrv-images {
+  width: 45%;
+  background: #f9fafb;
+  padding: 20px;
+  display: grid;
+  gap: 12px;
+  align-content: start;
+  border-right: 1px solid #edf2f7;
+}
+
+.admSrv-imageCell {
+  border-radius: 12px;
+  overflow: hidden;
+  /* height: 300px; */
+  background: white;
+  border: 1px solid #e5e7eb;
+}
+
+.admSrv-imageCell img {
+  width: 100%;
+  height: 100%;
+  object-fit:fill;
+  display: block;
+  transition: transform 0.2s;
+}
+
+.admSrv-imageCell:hover img {
+  transform: scale(1.02);
+}
+
+/* Image Grid Variations */
+.admSrv-images.img-count-1 {
+  grid-template-columns: 1fr;
+}
+.admSrv-images.img-count-1 .admSrv-imageCell {
+  aspect-ratio: 16/11;
+}
+
+.admSrv-images.img-count-2 {
+  grid-template-columns: 1fr 1fr;
+}
+.admSrv-images.img-count-2 .admSrv-imageCell {
+  aspect-ratio: 1;
+}
+
+.admSrv-images.img-count-3,
+.admSrv-images.img-count-4 {
+  grid-template-columns: 1fr 1fr;
+}
+.admSrv-images.img-count-3 .admSrv-imageCell,
+.admSrv-images.img-count-4 .admSrv-imageCell {
+  aspect-ratio: 1;
+}
+
+.admSrv-images.img-count-5 {
+  grid-template-columns: 1fr 1fr;
+}
+.admSrv-images.img-count-5 .admSrv-imageCell:first-child {
+  grid-column: span 2;
+  aspect-ratio: 16/9;
+}
+.admSrv-images.img-count-5 .admSrv-imageCell:not(:first-child) {
+  aspect-ratio: 1;
+}
+
+/* ✦ CONTENT - Clean Typography */
+.admSrv-content {
+  width: 55%;
+  padding: 28px;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  overflow-y: auto;
+  background: white;
+}
+
+/* HEADER */
+.admSrv-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+}
+
+.admSrv-header h2 {
+  margin: 0 0 6px 0;
+  font-size: 24px;
+  font-weight: 600;
+  color: #111827;
+  letter-spacing: -0.01em;
+  line-height: 1.2;
+}
+
+.admSrv-badge {
+  font-size: 12px;
+  color: #6b7280;
+  background: #eff3fb;
+  padding: 4px 10px;
+  border-radius: 20px;
+  font-weight: 500;
+}
+
+/* STATUS */
+.admSrv-status {
+  padding: 6px 14px;
+  border-radius: 30px;
+  font-size: 13px;
+  font-weight: 600;
+  text-transform: capitalize;
+}
+
+.admSrv-status.active {
+  background: #e6f7e6;
+  color: #0a5c0a;
+}
+
+.admSrv-status.inactive {
+  background: #fee9e7;
+  color: #a12b1e;
+}
+
+/* ✦ INFO GRID - Clean Cards */
+.admSrv-infoGrid {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 12px;
+  background: #eff3fb;
+  padding: 16px;
+  border-radius: 16px;
+}
+
+.admSrv-infoItem {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.admSrv-label {
+  font-size: 11px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.3px;
+  color: #6b7280;
+}
+
+.admSrv-value {
+  font-size: 16px;
+  font-weight: 600;
+  color: #111827;
+  line-height: 1.3;
+}
+
+.admSrv-sub {
+  font-size: 12px;
+  color: #6b7280;
+}
+
+/* TIMELINE */
+.admSrv-timeline {
+  display: flex;
+  gap: 24px;
+  padding: 12px 16px;
+  background: #eff3fb;
+  border-radius: 12px;
+  font-size: 13px;
+}
+
+.admSrv-timelineItem {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.admSrv-timelineDot {
+  width: 6px;
+  height: 6px;
+  background: #9ca3af;
+  border-radius: 50%;
+}
+
+.admSrv-timelineText {
+  color: #4b5563;
+}
+
+/* DESCRIPTION */
+.admSrv-description {
+  background: #f9fafb;
+  padding: 16px;
+  border-radius: 12px;
+}
+
+.admSrv-description .admSrv-label {
+  margin-bottom: 8px;
+  display: block;
+}
+
+.admSrv-description p {
+  margin: 0;
+  font-size: 14px;
+  line-height: 1.6;
+  color: #374151;
+}
+
+/* ✦ ACTIONS - Clean Buttons */
+.admSrv-actions {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+  margin-top: 4px;
+}
+
+.admSrv-edit,
+.admSrv-delete {
+  padding: 12px 16px;
+  border-radius: 10px;
+  font-size: 14px;
+  font-weight: 600;
+  border: none;
+  cursor: pointer;
+  transition: all 0.15s;
+  text-decoration: none;
+  text-align: center;
+}
+
+.admSrv-edit {
+  background: #198754;
+  color: white;
+}
+
+.admSrv-edit:hover {
+  background: #1f2937;
+}
+
+.admSrv-delete {
+  background: #ef4444;
+  color: white;
+}
+
+.admSrv-delete:hover {
+  background: #dc2626;
+}
+
+/* SCROLLBAR */
+.admSrv-content::-webkit-scrollbar {
+  width: 4px;
+}
+
+.admSrv-content::-webkit-scrollbar-track {
+  background: #f1f1f1;
+}
+
+.admSrv-content::-webkit-scrollbar-thumb {
+  background: #d1d5db;
+  border-radius: 4px;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+  .admSrv-modal {
+    flex-direction: column;
+    width: 95vw;
+  }
+  
+  .admSrv-images,
+  .admSrv-content {
+    width: 100%;
+  }
+  
+  .admSrv-images {
+    border-right: none;
+    border-bottom: 1px solid #edf2f7;
+    max-height: 300px;
+  }
+  
+  .admSrv-infoGrid {
+    grid-template-columns: 1fr;
+  }
+}
+
+
+
+/*  */
+/* ✦ FIXED DESCRIPTION - Clean Overflow Handling */
+
+.admSrv-description {
+  background: #eff3fb;
+  padding: 16px;
+  border-radius: 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.admSrv-description .admSrv-label {
+  margin-bottom: 0;
+  display: block;
+  flex-shrink: 0;
+}
+
+/* SOLUTION 1: SCROLLABLE DESCRIPTION (Recommended) */
+.admSrv-descriptionContent {
+  max-height: 120px; /* Fixed height - adjust as needed */
+  overflow-y: auto;
+  padding-right: 8px;
+}
+
+.admSrv-descriptionText {
+  margin: 0;
+  font-size: 14px;
+  line-height: 1.6;
+  color: #374151;
+  word-break: break-word; /* Break long words */
+  white-space: pre-wrap;   /* Preserve formatting */
+  overflow-wrap: break-word; /* Modern word break */
+}
+
+/* Custom scrollbar */
+.admSrv-descriptionContent::-webkit-scrollbar {
+  width: 4px;
+}
+
+.admSrv-descriptionContent::-webkit-scrollbar-track {
+  background: #f1f1f1;
+  border-radius: 4px;
+}
+
+.admSrv-descriptionContent::-webkit-scrollbar-thumb {
+  background: #d1d5db;
+  border-radius: 4px;
+}
+
+.admSrv-descriptionContent::-webkit-scrollbar-thumb:hover {
+  background: #9ca3af;
+}

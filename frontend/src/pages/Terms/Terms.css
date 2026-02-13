@@ -1,0 +1,163 @@
+/* Hero section */
+.terms-hero {
+  background: linear-gradient(
+   135deg,
+   #2563eb 0%,
+    #1d4ed8 100%
+  );
+  color: #ffffff;
+  padding: 5rem 0;
+  text-align: center;
+}
+
+/* Title */
+.terms-title {
+  font-size: clamp(2.5rem, 5vw, 4rem);
+  margin-bottom: 1rem;
+  color: #ffffff;
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+/* Subtitle */
+.terms-subtitle {
+  font-size: clamp(1.125rem, 3vw, 1.5rem);
+  color: rgba(255, 255, 255, 0.95);
+  font-weight: 300;
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+/* Date */
+.terms-date {
+  font-size: 1rem;
+  margin-top: 1rem;
+  color: rgba(255, 255, 255, 0.8);
+}
+
+/* Section */
+.terms-content-section {
+  padding: 5rem 0;
+  background-color: #f8fafc;
+}
+
+/* Wrapper */
+.terms-wrapper {
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+/* Card */
+.terms-card {
+  background: #ffffff;
+  padding: 3rem;
+  border-radius: 0.5rem;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.06);
+  border: 1px solid rgba(0,0,0,0.175);
+  transition:
+    transform 0.45s cubic-bezier(0.22, 1, 0.36, 1),
+    box-shadow 0.45s cubic-bezier(0.22, 1, 0.36, 1),
+    border-color 0.45s ease;
+
+}
+
+.terms-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 16px 40px rgba(0, 0, 0, 0.12);
+}
+
+
+/* Text */
+.terms-text {
+  color: #475569;
+  line-height: 1.8;
+  font-size: 1.0625rem;
+}
+
+/* Meta */
+.terms-meta {
+  margin-bottom: 2rem;
+}
+
+.terms-meta a {
+  color: #2563eb;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+/* Headings */
+.terms-text h3 {
+  color: #2563eb;
+  font-size: 1.5rem;
+  font-weight: 700;
+  margin: 2rem 0 1rem;
+}
+
+/* Paragraphs */
+.terms-text p {
+  margin-bottom: 1rem;
+}
+
+/* Lists */
+.terms-text ul {
+  margin-bottom: 1rem;
+  padding-left: 2rem;
+  list-style: none;
+}
+
+.terms-text li {
+  margin-bottom: 0.5rem;
+
+}
+
+/* Section */
+.cta-home {
+  background: linear-gradient(
+    135deg,
+   #2563eb 0%,
+   #2563eb 100%
+  );
+  padding: 4rem 0;
+  text-align: center;
+  margin-bottom: 80px;
+}
+
+/* Title */
+.cta-home-title {
+  color: #ffffff;
+  font-size: clamp(1.75rem, 4vw, 2.5rem);
+  font-weight: 700;
+  margin-bottom: 1rem;
+}
+
+/* Subtitle */
+.cta-home-subtitle {
+  color: rgba(255, 255, 255, 0.9);
+  font-size: 1.125rem;
+  margin-bottom: 2rem;
+}
+
+/* Button */
+.cta-home-button {
+  background-color: #2563eb;
+  color: #ffffff;
+  padding: 1rem 3rem;
+  font-size: 1.125rem;
+  font-weight: 600;
+  text-decoration: none;
+  display: inline-block;
+  border-radius: 0.5rem;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+
+  transition:
+    background-color 0.3s ease,
+    transform 0.3s ease,
+    box-shadow 0.3s ease;
+}
+
+/* Hover */
+.cta-home-button:hover {
+  background-color:#1d4ed8;
+  transform: translateY(-2px);
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.3);
+}

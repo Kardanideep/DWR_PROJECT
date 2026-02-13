@@ -1,0 +1,180 @@
+.vd-dashboard {
+  padding: 3rem 0;
+  background: #f8fafc;
+  min-height: 80vh;
+}
+
+.vd-container {
+  max-width: 1350px;
+  margin: auto;
+  padding: 0 1rem;
+}
+
+/* Approval Banner */
+.vd-approval-banner {
+  background: linear-gradient(135deg, #f59e0b, #d97706);
+  border-radius: 12px;
+  padding: 2rem;
+  color: white;
+  margin-bottom: 2rem;
+}
+
+.vd-approval-content {
+  display: flex;
+  gap: 1.5rem;
+  align-items: center;
+  /* justify-content: center; */
+}
+
+.vd-approval-icon {
+  width: 80px;
+  height: 80px;
+  background: rgba(255,255,255,0.2);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 2.5rem;
+}
+
+.vd-text {
+  margin-bottom: 0px;
+  font-size: 17px;
+}
+
+.vd-title {
+  font-size: 1.8rem;
+  font-weight: 700;
+}
+
+/* Grid */
+.vd-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 1.5rem;
+  margin-bottom: 2rem;
+}
+
+/* Card */
+.vd-card {
+  background: white;
+  border-radius: 8px;
+  padding: 2rem;
+  border: 1px solid rgba(0,0,0,0.17);
+  box-shadow: 0 4px 14px rgba(0,0,0,0.05);
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.vd-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 24px rgba(0,0,0,0.1);
+}
+
+.vd-card h3 {
+  font-size: 20px;
+  font-weight: 700;
+  margin-bottom: 1rem;
+  color: #2563eb;
+}
+
+.vd-card p {
+  font-size: 0.9rem;
+  color: #64748b;
+}
+
+.vd-center {
+  text-align: center;
+}
+
+.vd-disabled {
+  opacity: 0.6;
+}
+
+/* Icons */
+.vd-icon {
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  margin: 0 auto 1.5rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 2rem;
+  color: white;
+}
+
+.vd-blue { background: linear-gradient(135deg, #2563eb, #1d4ed8); }
+.vd-orange { background: linear-gradient(135deg, #f59e0b, #d97706); }
+.vd-purple { background: linear-gradient(135deg, #667eea, #764ba2); }
+.vd-gray { background: #e2e8f0; color: #94a3b8; }
+
+/* Buttons */
+.vd-btn {
+  display: inline-block;
+  width: 100%;
+  padding: 0.875rem;
+  border-radius: 8px;
+  /* font-weight: 600; */
+  text-decoration: none;
+  border: none;
+  cursor: pointer;
+}
+
+.vd-primary {
+  background: #2563eb;
+  color: white;
+}
+
+.vd-orange {
+  color: white;
+}
+
+.vd-gradient {
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  color: white;
+}
+
+.vd-lock {
+  background: #cbd5e1;
+  color: #64748b;
+}
+
+/* Info Card */
+.vd-info-card h3 {
+  margin-bottom: 1.5rem;
+  color: #2563eb;
+}
+
+.vd-info-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 1.5rem;
+}
+
+.vd-info-grid span {
+  font-size: 0.8rem;
+  text-transform: uppercase;
+  color: #64748b;
+  font-weight: 600;
+}
+
+.vd-info-grid p {
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: #1e293b;
+}
+
+.vd-mono {
+  font-family: monospace;
+}
+
+.vd-status {
+  color: #f59e0b;
+  font-weight: 700;
+}
+
+.deepser {
+  font-size: 1rem !important;
+  font-weight: 600 !important;
+  color: #1e293b !important;
+}

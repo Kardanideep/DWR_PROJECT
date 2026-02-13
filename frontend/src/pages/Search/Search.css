@@ -1,0 +1,271 @@
+.search-results {
+  padding: 3rem 0;
+  background-color: #f8fafc;
+  min-height: 70vh;
+}
+
+/* Header */
+.search-header {
+  margin-bottom: 2rem;
+}
+
+.back-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  color: #64748b;
+  text-decoration: none;
+  font-weight: 600;
+  margin-bottom: 0.75rem;
+}
+
+.search-title {
+  font-size: 2rem;
+  font-weight: 700;
+  color: #1e293b;
+  margin-bottom: 0.5rem;
+}
+
+.search-title i {
+  color: #1e293b;
+  margin-right: 0.25rem;
+}
+
+.search-meta {
+  color: #475569;
+}
+
+/* Grid */
+.search-vendor-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(350px, 1fr));
+  gap: 1.5rem;
+}
+
+/* Card */
+.vendor-card {
+  position: relative;
+  padding: 1.5rem;
+  background: #fff;
+  border-radius: 5px;
+  border:1px solid rgba(0,0,0,0.17);
+  box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.vendor-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 30px rgba(0,0,0,0.15);
+}
+
+/* Images */
+.vendor-images {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(80px, 1fr));
+  gap: 0.5rem;
+  margin-bottom: 1.5rem;
+}
+
+.vendor-images img {
+  width: 100%;
+  height: 80px;
+  object-fit: cover;
+  border-radius: 8px;
+  border: 1px solid #e2e8f0;
+}
+
+/* Info */
+.vendor-info h3 {
+  font-size: 1.25rem;
+  font-weight: 700;
+  margin-bottom: 0.5rem;
+}
+
+.vendor-meta {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  color:#475569;
+  font-size: 0.9375rem;
+}
+
+.vendor-meta i {
+  width: 18px;
+}
+
+.vendor-meta .fa-map-marker-alt {
+  color:#f97316;
+}
+
+.vendor-meta .fa-bolt {
+  color: #2563eb;
+}
+
+/* Rating */
+.vendor-rating {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  margin-top: 2rem;
+}
+
+.stars i {
+  color: #fbbf24;
+  font-size: 0.875rem;
+}
+
+
+
+
+/* Description */
+.vendor-desc {
+  color: #475569;
+  font-size: 0.875rem;
+  margin-bottom: 1.5rem;
+  line-height: 1.6;
+}
+
+/* Buttons */
+.vendor-actions {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0.75rem;
+}
+
+.btn-call {
+  background: #2563eb;
+  color: #fff;
+}
+
+.btn-whatsapp {
+  background: #25D366;
+  color: #fff;
+}
+
+.btn-call,
+.btn-whatsapp,
+.btn-enquiry {
+  border: none;
+  padding: 0.875rem;
+  border-radius: 5px;
+  font-size: 0.9375rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: transform 0.3s ease, background 0.3s ease;
+}
+
+.btn-enquiry{
+    width: 100%;
+}
+
+.btn-call:hover,
+.btn-whatsapp:hover,
+.btn-enquiry:hover {
+  transform: translateY(-2px);
+}
+
+.btn-enquiry {
+  margin-top: 0.75rem;
+  background: transparent;
+  border: 1px solid #2563eb;
+  color: #2563eb;
+}
+
+.btn-enquiry:hover {
+  background: #2563eb;
+  color: #fff;
+}   
+
+/* Verified */
+.verified-badge {
+  position: absolute;
+  top: 1rem;
+  right: 1rem;
+  background: #10b981;
+  color: #fff;
+  padding: 0.375rem 0.75rem;
+  border-radius: 6px;
+  font-size: 0.75rem;
+  font-weight: 600;
+}
+
+/* Lead Info */
+.lead-info {
+  margin-top: 2rem;
+  padding: 1rem;
+  background: linear-gradient(135deg, #e0f2fe, #dbeafe);
+  border-radius: 12px;
+  border-left: 4px solid #2563eb;
+}
+
+.lead-info i {
+  color: #2563eb;
+  margin-right: 0.25rem;
+}
+
+.lead-info a {
+  color: #2563eb;
+  text-decoration: underline;
+}
+
+.empty-state {
+  width: 100%;             
+  padding: 4rem 2rem;
+  border-radius: 1rem;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;     
+  justify-content: center; 
+
+  text-align: center;
+}
+
+
+
+.empty-icon {
+  font-size: 4rem;
+  margin-bottom: 1.5rem;
+  opacity: 0.3;
+  color:#475569;
+}
+.empty-btn i{
+  font-size: 20px !important;
+  color: white !important;
+}
+
+.empty-title {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color:#1e293b;
+  margin-bottom: 1rem;
+}
+
+.empty-text {
+  color: #475569;
+  font-size: 1rem;
+  margin-bottom: 2rem;
+}
+
+.empty-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+
+.login-rate-btn {
+  /* padding: 0.375re; */
+  font-size: 12px !important;
+  border-radius: 6px;
+  padding: 5px !important;
+  text-decoration: none;
+  display: inline-flex;
+  margin-left: 0 !important;
+  margin-top:   5px !important;
+  align-items: center;
+  gap: 0.25rem;
+  width: 30%;
+}
+
+

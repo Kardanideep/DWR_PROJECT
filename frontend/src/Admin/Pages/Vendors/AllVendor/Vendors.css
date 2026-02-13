@@ -1,0 +1,160 @@
+.admin-vendors {
+  padding: 20px;
+}
+
+/* HEADER */
+.vendor-header h2 {
+  color: #0f766e; /* teal instead of blue */
+}
+
+.vendor-header p {
+  color: #6c757d;
+}
+
+/* TABLE WRAPPER */
+.vendor-table-wrapper {
+  margin-top: 20px;
+  background: #fff;
+  border-radius: 12px;
+  padding: 15px;
+  border: 1px solid #eee;
+  
+}
+
+/* TABLE */
+.vendor-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.vendor-table th {
+  text-align: left;
+  padding: 12px;
+  background: #198754; /* teal bg */
+  color: #ffffff;
+}
+
+.vendor-table td {
+  padding: 12px;
+  border-bottom: 1px solid #f1f1f1;
+}
+
+.vendor-table tr:hover {
+  background: rgba(20,184,166,0.05);
+}
+
+/* STATUS */
+.vendor-status {
+  padding: 4px 10px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.vendor-status.active {
+  background: rgba(34,197,94,0.15);
+  color: #16a34a;
+}
+
+.vendor-status.blocked {
+  background: rgba(239,68,68,0.15);
+  color: #dc2626;
+}
+
+/* EDIT BUTTON */
+.vendor-edit-btn {
+  padding: 6px 12px;
+  background: #198754; /* teal button */
+  color: #fff;
+  border-radius: 6px;
+  text-decoration: none;
+  font-size: 15px;
+}
+
+.vendor-edit-btn:hover {
+  background: #3f9c70;
+}
+
+.vendor-table {
+  width: 100%;
+  border-collapse: collapse;
+  background: #fff;
+  border-radius: 14px;
+  overflow: hidden;
+  box-shadow: 0 4px 14px rgba(0,0,0,0.06);
+}
+
+/* HEADER */
+.vendor-table thead {
+  background: #f8fafc;
+}
+
+.vendor-table th {
+  text-align: left;
+  padding: 14px 16px;
+  font-size: 14px;
+  font-weight: 600;
+  color: #ffffff;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+/* BODY */
+.vendor-table td {
+  padding: 14px 16px;
+  font-size: 14px;
+  border-bottom: 1px solid #f1f5f9;
+}
+
+.vendor-table tbody tr:hover {
+  background: #f9fafb;
+  transition: 0.2s ease;
+}
+
+/* NAME */
+.vendor-name {
+  font-weight: 600;
+  color: #111827;
+}
+
+/* STATUS BADGES */
+.vendor-status-badge {
+  padding: 6px 12px;
+  border-radius: 999px;
+  font-size: 12px;
+  font-weight: 600;
+  text-transform: capitalize;
+}
+
+/* STATUS COLORS */
+.vendor-status-badge.active {
+  background: rgba(34,197,94,0.12);
+  color: #16a34a;
+}
+
+.vendor-status-badge.pending {
+  background: rgba(245,158,11,0.15);
+  color: #d97706;
+}
+
+.vendor-status-badge.blocked,
+.vendor-status-badge.inactive {
+  background: rgba(239,68,68,0.12);
+  color: #dc2626;
+}
+
+/* ACTION BUTTON */
+.vendor-view-btn {
+  background: rgba(37,99,235,0.12);
+  color: #2563eb;
+  padding: 6px 14px;
+  border-radius: 999px;
+  font-size: 13px;
+  font-weight: 600;
+  text-decoration: none;
+  transition: 0.2s ease;
+}
+
+.vendor-view-btn:hover {
+  background: #2563eb;
+  color: #fff;
+}

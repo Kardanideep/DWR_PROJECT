@@ -1,0 +1,294 @@
+/* 🌊 Page Background */
+.admin-login-page {
+  display: flex;
+  height: 100vh;
+  font-family: "Poppins", sans-serif;
+  background: linear-gradient(135deg, #e0f2fe, #f0f9ff);
+}
+
+/* 🌊 LEFT PANEL */
+.admin-login-left {
+  flex: 1;
+  background: linear-gradient(140deg, #38bdf8, #2563eb);
+  color: #fff;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.admin-brand {
+  text-align: center;
+}
+
+.admin-brand h1 {
+  font-size: 46px;
+  letter-spacing: 3px;
+  margin-bottom: 10px;
+}
+
+.admin-brand p {
+  opacity: 0.9;
+}
+
+/* 🌊 RIGHT AREA */
+.admin-login-right {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* 💎 GLASS LOGIN CARD */
+.admin-login-card {
+  width: 380px;
+  padding: 40px;
+  border-radius: 18px;
+  background: rgba(255, 255, 255, 0.85);
+  backdrop-filter: blur(12px);
+  box-shadow: 0 20px 40px rgba(37, 99, 235, 0.15);
+  border: 1px solid rgba(37, 99, 235, 0.15);
+  transition: 0.4s;
+}
+
+.admin-login-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 25px 50px rgba(37, 99, 235, 0.25);
+}
+
+/* 💎 TITLE */
+.admin-login-title {
+  text-align: center;
+  margin-bottom: 25px;
+  font-size: 28px;
+  color: #1e3a8a;
+}
+
+/* 💎 ERROR */
+.admin-error {
+  background: #fee2e2;
+  color: #b91c1c;
+  padding: 10px;
+  border-radius: 8px;
+  margin-bottom: 15px;
+  font-size: 14px;
+  text-align: center;
+}
+
+/* 💎 INPUT */
+.admin-field {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 18px;
+}
+
+.admin-field label {
+  margin-bottom: 6px;
+  font-size: 14px;
+  color: #374151;
+}
+
+.admin-field input {
+  padding: 12px;
+  border-radius: 8px;
+  border: 1px solid #bfdbfe;
+  background: #f8fafc;
+  font-size: 14px;
+  transition: 0.3s;
+}
+
+.admin-field input::placeholder {
+  color: #94a3b8;
+}
+
+.admin-field input:focus {
+  outline: none;
+  border-color: #2563eb;
+  background: #fff;
+  box-shadow: 0 0 10px rgba(37, 99, 235, 0.3);
+}
+
+/* 💎 PASSWORD */
+.admin-pass-wrapper {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.admin-pass-toggle {
+  position: absolute;
+  right: 12px;
+  cursor: pointer;
+  font-size: 12px;
+  color: #2563eb;
+}
+
+/* 💎 OPTIONS */
+.admin-options {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 13px;
+  margin-bottom: 22px;
+  color: #374151;
+}
+
+.admin-forgot {
+  color: #2563eb;
+  cursor: pointer;
+}
+
+/* 💎 ROYAL LIGHT BUTTON */
+.admin-login-btn {
+  width: 100%;
+  padding: 13px;
+  background: linear-gradient(135deg, #38bdf8, #2563eb);
+  border: none;
+  border-radius: 10px;
+  color: #fff;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.4s;
+}
+
+.admin-login-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 20px rgba(37, 99, 235, 0.4);
+}
+
+/* 💎 FOOTER */
+.admin-footer {
+  margin-top: 20px;
+  text-align: center;
+  font-size: 12px;
+  color: #6b7280;
+}
+
+/* 💎 RESPONSIVE */
+@media (max-width: 768px) {
+  .admin-login-page {
+    flex-direction: column;
+  }
+
+  .admin-login-left {
+    display: none;
+  }
+}
+/* 🌊 LEFT PANEL – SUBTLE ROYAL LIGHT MIX */
+.admin-login-left {
+  flex: 1;
+  background: linear-gradient(
+    140deg,
+    #e0f2fe 0%,
+    #dbeafe 35%,
+    #ede9fe 70%,
+    #f8fafc 100%
+  );
+  color: #1e3a8a;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+  overflow: hidden;
+}
+
+/* ✨ soft glass glow */
+.admin-login-left::before {
+  content: "";
+  position: absolute;
+  width: 320px;
+  height: 320px;
+  background: rgba(59, 130, 246, 0.15);
+  filter: blur(120px);
+  border-radius: 50%;
+  top: -60px;
+  left: -60px;
+}
+
+/* ✨ subtle purple royal glow */
+.admin-login-left::after {
+  content: "";
+  position: absolute;
+  width: 260px;
+  height: 260px;
+  background: rgba(168, 85, 247, 0.12);
+  filter: blur(110px);
+  border-radius: 50%;
+  bottom: -60px;
+  right: -60px;
+}
+
+.admin-brand {
+  position: relative;
+  z-index: 2;
+  text-align: center;
+}
+
+.admin-brand h1 {
+  font-size: 50px;
+  letter-spacing: 3px;
+  margin-bottom: 10px;
+  color: #1e40af;
+}
+
+.admin-brand p {
+  color: #475569;
+}
+/* 🌊 MERGED BACKGROUND (LEFT → RIGHT FLOW) */
+.admin-login-page {
+  display: flex;
+  height: 100vh;
+  font-family: "Poppins", sans-serif;
+  background: linear-gradient(
+    120deg,
+    #e0f2fe 0%,
+    #dbeafe 30%,
+    #ede9fe 65%,
+    #f8fafc 100%
+  );
+}
+.admin-login-left {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: transparent; /* important */
+  position: relative;
+}
+.admin-login-right {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: transparent; /* important */
+}
+.admin-login-page {
+  display: flex;
+  height: 100vh;
+  font-family: "Poppins", sans-serif;
+  background: linear-gradient(120deg, #f0f9ff, #f8fafc);
+}
+.admin-login-left {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+
+  /* 👇 subtle royal tint instead of full color */
+  background: linear-gradient(
+    140deg,
+    rgba(56, 189, 248, 0.18),
+    rgba(99, 102, 241, 0.12)
+  );
+  backdrop-filter: blur(6px);
+}
+.admin-login-right {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  /* 👇 brighter area for form */
+  background: rgba(255, 255, 255, 0.6);
+}

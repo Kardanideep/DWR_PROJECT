@@ -1,0 +1,198 @@
+
+.vs-container {
+  padding: 1.5rem;
+  margin: 0 70px;
+}
+
+
+.vs-headers {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1.25rem;
+
+  background: linear-gradient(
+    135deg,
+    #2563eb 0%,
+    #1d4ed8 100%
+  );
+  padding: 2.2rem;
+  border-radius: 10px;
+}
+
+
+.vs-title {
+  font-size: 1.85rem;
+  font-weight: 600;
+  margin-bottom: 0.25rem;
+  color:white
+}
+
+.vs-subtitle {
+  color: white;
+  margin: 0;
+}
+
+
+.vs-add-btn {
+  background: #2563eb;
+  color: #fff;
+  padding: 12px 18px;
+  border-radius: 6px;
+  font-weight: 600;
+  text-decoration: none;
+  transition: all 0.3s ease;
+}
+
+.vs-add-btn:hover {
+  background: #245fde;
+  box-shadow: #245fde;
+  transform: translateY(-2px);
+}
+
+
+
+.vs-table-wrapper {
+  background: #fff;
+  border-bottom: 1px solid #d6d6d6;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.vs-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.vs-table th,
+.vs-table td {
+  padding: 0.75rem;
+  height: 55px;
+  border-bottom: 1px solid #e5e7eb;
+  font-size: 0.875rem;
+}
+
+.vs-table th {
+  background: linear-gradient(
+    135deg,
+    #2563eb 0%,
+    #1d4ed8 100%
+  );
+  font-weight: 600;
+  color: white;
+  /* font-size:1rem; */
+  padding-left: 20px;
+}
+
+.vs-table td {
+    height: 60px;
+}
+
+.vs-text-center {
+  text-align: center;
+}
+
+
+.vs-badge-category {
+  background: linear-gradient(135deg, #17a2b8 0%, #138496 100%);
+  color: #fff;
+  padding: 0.50rem 0.5rem;
+  border-radius: 50px;
+  font-size: 13px;
+}
+
+
+.vs-badgedeep.active {
+  background: linear-gradient(135deg, #28a745 0%, #20c997 100%);
+  color: #ffffff;     
+  font-weight: 500;
+  padding: 0.50rem 0.5rem;
+  font-size: 13px;
+  border-radius: 50px;
+  gap: 8px;
+}
+
+.vs-badgedeep.active i {
+  padding-right: 5px;
+}
+
+
+.vs-badgedeep.inactive {
+  background: linear-gradient(135deg, #6c757d 0%, #5a6268 100%);
+  color: #ffffff;     
+  font-weight: 500;
+  padding: 0.50rem 0.5rem;
+  font-size: 13px;
+  border-radius: 50px;
+  gap: 8px;
+}
+
+.vs-badgedeep.inactive i {
+  padding-right: 5px;
+}
+
+.vs-btn {
+  border: none;
+  padding: 0.35rem 0.6rem;
+  border-radius: 6px;
+  font-size: 0.75rem;
+  margin: 0 2px;
+  cursor: pointer;
+}
+
+.vs-btn-edit {
+  background: linear-gradient(135deg, #ffc107 0%, #ff9800 100%);
+  color: #212529;
+  font-size: 16px;
+  text-decoration: none;
+}
+
+.vs-btn-toggle {
+  background: linear-gradient(135deg, #17a2b8 0%, #138496 100%);
+  color: #ffffff;
+  font-size: 13px;
+  margin: 0 10px;
+}
+
+.vs-btn-delete {
+  background: linear-gradient(135deg, #dc3545 0%, #c82333 100%);
+  color: #ffffff;
+    font-size: 13px;
+}
+
+.service-th{
+    width: 25%;
+}
+
+.category-th{
+    width: 15%;
+}
+
+.empty-state i {
+    font-size:4rem;
+    /* font-weight: 900; */
+    color : #9ba2a8;
+}
+
+.empty-state{
+    color:#9ba2a8;
+}
+
+.add-service {
+    background-color: #2563eb;
+    font-weight: 600;
+    color: white;
+    padding : 15px;
+    padding-left: 10px;
+    padding-right: 10px;
+    border-radius: 10px;
+    margin-top: 20px;
+    text-decoration: none;
+}
+
+.add-service:hover {
+    background-color: #245fde;
+    box-shadow: #245fde;
+    transform: translateY(-2px);
+}
+

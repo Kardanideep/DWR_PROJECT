@@ -1,0 +1,262 @@
+.vp-section {
+  padding: 3rem 0;
+  background: #f8fafc;
+}
+
+.vp-container {
+  max-width: 1300px;
+  margin: auto;
+  padding: 0 1rem;
+}
+
+/* Header */
+.vp-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 2rem;
+}
+
+.vp-back-link {
+  display: inline-flex;
+  align-items: center;
+  gap: .5rem;
+  color: #64748b;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.vp-title {
+  font-size: 2rem;
+  font-weight: 700;
+  color: #1e293b;
+  margin: .5rem 0 0;
+}
+
+.vp-edit-btn {
+  background: #2563eb;
+  color: #fff;
+  padding: .85rem 1.5rem;
+  border-radius: 8px;
+  text-decoration: none;
+}
+
+/* Status */
+.vp-status-badge {
+  display: inline-block;
+  padding: .75rem 1.5rem;
+  background: #fef3c7;
+  color: #92400e;
+  border-radius: 8px;
+  border-left: 4px solid #f59e0b;
+  font-weight: 500;
+}
+
+.vp-status-text {
+  margin-top: .5rem;
+  color: #64748b;
+}
+
+/* Layout */
+.vp-grid {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 1.5rem;
+  margin-top: 30px;
+}
+
+/* Cards */
+.vp-card {
+  background: #fff;
+  border-radius: 12px;
+  border: 1px solid rgba(0,0,0,.1);
+  padding: 1.75rem;
+  box-shadow: 0 4px 14px rgba(0,0,0,.05);
+  transition: all .3s ease;
+}
+
+.vp-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 12px 28px rgba(0,0,0,.15);
+}
+
+/* Content */
+.vp-card-title {
+  font-size: 1.5rem;
+  font-weight: 700;
+  margin-bottom: 1.5rem;
+  border-bottom: 2px solid #f1f5f9;
+  padding-bottom: 1rem;
+}
+
+.vp-field label {
+  display: block;
+  font-size: .80rem;
+  /* font-weight: 600; */
+  color: #64748b;
+  text-transform: uppercase;
+  margin-bottom: .35rem;
+}
+
+.vp-field{
+    margin-bottom: 30px;
+}
+
+.vp-field p {
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: #1e293b;
+  margin-top: 10px;
+}
+
+
+.vp-field i{
+    color: #f59e0b;
+}
+
+.vp-field small.war{
+    color: #94a3b8;
+}
+.vp-field i.war{
+    color: #94a3b8;
+}
+
+.vp-box {
+  background: #f8fafc;
+  padding: 1rem;
+  border-radius: 8px;
+  color: #475569;
+}
+
+.vp-side-card{
+    margin-bottom: 20px ;
+}
+
+/* Sidebar */
+.vp-side-title {
+  font-weight: 600;
+  margin-bottom: 1rem;
+}
+
+.vp-empty {
+  text-align: center;
+  color: #94a3b8;
+  padding: 1.5rem;
+}
+
+/* Utils */
+.vp-mono { font-family: monospace; }
+
+/* Sidebar */
+.vp-sidebar {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+/* Card */
+.vp-card {
+  background: #fff;
+  border-radius: 12px;
+  padding: 1.5rem;
+  border: 1px solid rgba(0,0,0,0.1);
+  box-shadow: 0 4px 14px rgba(0,0,0,0.05);
+  transition: all 0.3s ease;
+}
+
+.vp-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 28px rgba(0,0,0,0.15);
+}
+
+/* Titles */
+.vp-side-title {
+  font-size: 1.125rem;
+  font-weight: 600;
+  color: #1e293b;
+  margin-bottom: 1rem;
+}
+
+/* Category List */
+.vp-category-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.vp-category-item {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 1rem;
+  background: linear-gradient(135deg, #eff6ff 0%, #dbeafe 100%);
+  border-radius: 8px;
+  transition: transform .25s ease;
+  margin-bottom: 10px;
+}
+
+.vp-category-item:hover {
+  transform: scale(1.02);
+}
+
+.vp-category-icon {
+  width: 40px;
+  height: 40px;
+  background: linear-gradient(135deg, #2563eb 0%, #1d4ed8 100%);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #fff;
+  font-size: 1.25rem;
+}
+
+.vp-category-info h4 {
+  margin: 0;
+  font-size: 1rem;
+  font-weight: 700;
+  color: #1e293b;
+}
+
+.vp-category-info p {
+  margin: 0;
+  font-size: 0.75rem;
+  color: #64748b;
+}
+
+/* Location */
+.vp-location-item {
+  margin-bottom: 1rem;
+}
+
+.vp-location-item span {
+  display: block;
+  font-size: 0.75rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  color: #64748b;
+}
+
+.vp-location-item p {
+  margin: 0;
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: #1e293b;
+}
+
+.vp-address-text {
+  line-height: 1.6;
+  font-weight: 500;
+}
+
+/* Utils */
+.vp-mono {
+  font-family: monospace;
+}
+
+.vp-box,
+.vp-address-text {
+  white-space: pre-wrap;      /* keep normal wrapping */
+  word-break: break-word;     /* break long words */
+  overflow-wrap: anywhere;    /* force wrap if needed */
+}

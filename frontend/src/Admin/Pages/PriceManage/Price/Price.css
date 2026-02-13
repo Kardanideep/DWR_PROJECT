@@ -1,0 +1,170 @@
+.price-page{
+  padding: 20px;
+}
+
+/* GRID */
+.price-card-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 24px;
+  margin-top: 25px;
+}
+
+/* CARD */
+.price-card {
+  position: relative;
+  padding: 20px;
+  border-radius: 18px;
+
+  background: linear-gradient(
+    135deg,
+    rgba(59,130,246,0.10),
+    rgba(37,99,235,0.05)
+  );
+
+  backdrop-filter: blur(14px);
+  border: 1px solid rgba(37,99,235,0.15);
+
+  transition: all 0.35s ease;
+  overflow: hidden;
+
+  cursor: pointer;
+}
+
+
+.price-card:hover {
+  transform: translateY(-6px) scale(1.01);
+  box-shadow: 0 18px 40px rgba(0,0,0,0.08);
+}
+
+/* HEADER */
+.price-card-header {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+/* AVATAR */
+.vendor-avatar {
+  width: 46px;
+  height: 46px;
+  border-radius: 12px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  font-weight: 700;
+  font-size: 18px;
+
+  background: linear-gradient(135deg,#2563eb,#4f46e5);
+  color: white;
+}
+
+/* INFO */
+.vendor-info h3 {
+  margin: 0;
+  font-size: 16px;
+  font-weight: 600;
+}
+
+.vendor-id {
+  font-size: 12px;
+  opacity: 0.6;
+}
+
+/* SERVICE COUNT BADGE */
+.service-count {
+  margin-left: auto;
+
+  min-width: 34px;
+  height: 34px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  border-radius: 10px;
+  font-weight: 600;
+
+  background: rgba(37,99,235,0.1);
+  color: #2563eb;
+}
+
+/* DIVIDER */
+.price-divider {
+  height: 1px;
+  background: rgba(0,0,0,0.05);
+  margin: 16px 0;
+}
+
+/* BODY */
+.price-card-body {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+/* CATEGORY PILLS */
+.category-pill {
+  padding: 6px 12px;
+  border-radius: 999px;
+
+  font-size: 13px;
+  font-weight: 500;
+
+  background: rgba(79,70,229,0.08);
+  color: #4f46e5;
+
+  transition: 0.2s;
+}
+
+.category-pill:hover {
+  background: #4f46e5;
+  color: white;
+}
+
+.no-category {
+  font-size: 13px;
+  opacity: 0.6;
+}
+
+.wallet-box {
+  display: flex;
+  align-items: center;     /* vertical center */
+  justify-content: center; /* horizontal center */
+  gap: 8px;                /* space between label & amount */
+  padding: 12px 10px;
+  text-align: center;
+}
+
+.wallet-label {
+  font-size: 14px;
+  color: #6b7280;
+}
+
+.wallet-amount {
+  font-size: 20px;
+  font-weight: 600;
+  color: #16a34a;
+  margin: 0;              /* remove default h2 margin if used */
+}
+
+.wallet-amount {
+  font-size: 20px;
+  font-weight: 600;
+  color: #16a34a; /* green when balance exists */
+  margin: 0;
+}
+
+/* ✅ Red style when wallet is empty */
+.wallet-zero {
+  color: #dc2626;
+}
+
+
+.price-card-link {
+  text-decoration: none;
+  color: inherit;
+  display: block;
+}

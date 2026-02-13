@@ -1,0 +1,76 @@
+.registers-page {
+    /* min-height: 100vh; */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+}
+
+.registers-card {
+  background: #ffffff;
+  padding: 28px;
+  margin: 20px;
+  /* padding-bottom: 100px; */
+  width: 90%;
+  /* height: 750px; */
+  max-width: 650px;
+  border-radius: 5px;
+  border: 1px solid rgb(0,0,0,0.17);
+}
+
+.registers-title {
+  /* text-align: center; */
+  margin-bottom: 20px;
+  color: #ffffff;
+  display: flex;
+  padding: 9px 20px;
+  /* justify-content: center; */
+  gap: 8px;
+  font-size: 23px;
+  font-weight: 600;
+  background-color: #2563eb;
+  border-radius: 5px 5px 0 0;
+
+}
+
+.registers-form {
+  display: flex;
+  height: 90%;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  margin-top: 20px;
+}
+
+ .registers-form .form-groups {
+  
+  width: 90%;
+  margin: auto;
+  margin-bottom: 10px;
+  
+}
+
+.registers-form label {
+  margin-bottom: 10px;
+}
+
+.user-registers-btn.user{
+  width: 90%;
+  margin-top: -8px;
+}
+
+.registers-text.user{
+  display: flex;
+  justify-content: center;
+  color: gray;
+  margin-top: -8px;
+}
+
+.registers-link{
+  margin-left: 10px;
+}
+
+.vendors-box {
+  background-color: #f97316;
+}

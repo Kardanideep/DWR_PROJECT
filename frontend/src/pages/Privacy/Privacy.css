@@ -1,0 +1,146 @@
+/* Hero */
+.policy-hero {
+  background: linear-gradient(135deg, #2563eb 0%, #1d4ed8 100%);
+  color: #ffffff;
+  padding: 5rem 0;
+  text-align: center;
+}
+
+/* Title */
+.policy-title {
+  font-size: clamp(2.5rem, 5vw, 4rem);
+  margin-bottom: 1rem;
+  color: #ffffff;
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+/* Subtitle */
+.policy-subtitle {
+  font-size: clamp(1.125rem, 3vw, 1.5rem);
+  color: rgba(255, 255, 255, 0.95);
+  font-weight: 300;
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+/* Date */
+.policy-date {
+  font-size: 1rem;
+  margin-top: 1rem;
+  color: rgba(255, 255, 255, 0.8);
+}
+
+/* Section */
+.policy-content-section {
+  padding: 5rem 0;
+  background-color:#f8fafc;
+}
+
+/* Wrapper */
+.policy-wrapper {
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+/* Card */
+.policy-card {
+  background: #ffffff;
+  padding: 3rem;
+  border-radius: 0.5rem;
+  border: 1px solid rgba(0, 0, 0, 0.175);
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.06);
+  transition: transform 0.4s ease, box-shadow 0.4s ease;
+}
+
+.policy-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 16px 40px rgba(0, 0, 0, 0.12);
+}
+
+/* Text */
+.policy-text {
+  color: #475569;
+  line-height: 1.8;
+  font-size: 1.0625rem;
+}
+
+/* Intro */
+.policy-intro {
+  margin-bottom: 2rem;
+}
+
+/* Headings */
+.policy-text h3 {
+  color:#2563eb;
+  font-size: 1.5rem;
+  font-weight: 700;
+  margin: 2rem 0 1rem;
+}
+
+/* Paragraphs */
+.policy-text p {
+  margin-bottom: 1rem;
+}
+
+/* Lists (NO bullets, as you requested earlier) */
+.policy-text ul {
+  list-style: none;
+  margin-bottom: 1rem;
+}
+
+.policy-text li {
+  margin-bottom: 0.5rem;
+}
+
+/* Section */
+.privacy-cta {
+  background: linear-gradient(
+    135deg,
+   #2563eb 0%,
+    #1d4ed8 100%
+  );
+  padding: 4rem 0;
+  margin-bottom: 80px;
+  text-align: center;
+}
+
+/* Title */
+.privacy-cta-title {
+  color: #ffffff;
+  font-size: clamp(1.75rem, 4vw, 2.5rem);
+  font-weight: 700;
+  margin-bottom: 1rem;
+}
+
+/* Subtitle */
+.privacy-cta-subtitle {
+  color: rgba(255, 255, 255, 0.9);
+  font-size: 1.125rem;
+  margin-bottom: 2rem;
+}
+
+/* Button */
+.privacy-cta-button {
+  background-color: #2563eb;
+  color: #ffffff;
+  padding: 1rem 3rem;
+  font-size: 1.125rem;
+  font-weight: 600;
+  text-decoration: none;
+  display: inline-block;
+  border-radius: 0.5rem;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+
+  transition:
+    background-color 0.3s ease,
+    transform 0.3s ease,
+    box-shadow 0.3s ease;
+}
+
+/* Hover */
+.privacy-cta-button:hover {
+  background-color: #2563eb;
+  transform: translateY(-2px);
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.3);
+}
